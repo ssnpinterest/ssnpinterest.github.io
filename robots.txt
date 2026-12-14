@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ssnpinterest.github.io/sitemap.xml
